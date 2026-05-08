@@ -70,7 +70,7 @@ export default function LandingPage() {
           href: "tel:+13232459154",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/full-shot-roofers-working-together-with-helmets_23-2149343707.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/full-shot-roofers-working-together-with-helmets_23-2149343707.jpg?_wi=1"
       imageAlt="Professional Roofing Services in LA"
     />
   </div>
@@ -94,7 +94,7 @@ export default function LandingPage() {
           description: "Advanced diagnostics to identify and fix hidden water leaks quickly.",
           bentoComponent: "reveal-icon",
           icon: Droplets,
-          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-roofers-working-together-with-helmets_23-2149343707.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-roofers-working-together-with-helmets_23-2149343707.jpg?_wi=2",
           imageAlt: "roof repair icon",
         },
         {
